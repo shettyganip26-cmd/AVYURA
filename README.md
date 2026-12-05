@@ -1,4 +1,4 @@
-<div align="center">
+[<div align="center">
 
 <img src="docs/assets/avyura_crest.png" alt="AVYURA Royal Crest" width="136" />
 
@@ -231,3 +231,7 @@ All third-party application names, package identifiers, and brand references inc
 
 Copyright © 2026 **Ganesh Shetty** (Architect and Creator).  
 Licensed under the **Apache License, Version 2.0** — see the [LICENSE](LICENSE) file for full license terms and third-party open-source attribution notices.
+](https://github.com/shettyganip26-cmd/AVYURA.git
+
+
+https://github.com/shettyganip26-cmd/AVYURA/releases/tag/v5.016)
